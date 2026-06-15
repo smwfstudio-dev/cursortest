@@ -28,8 +28,13 @@ SMWFstudio/
 
 ## Uruchomienie lokalne
 
-Wystarczy otworzyć `index.html` w przeglądarce. Ponieważ ścieżki są bezwzględne
-(`/style.css`, `/assets/...`), do testów najwygodniej użyć prostego serwera:
+Ścieżki do plików są **względne**, więc stronę można obejrzeć na dwa sposoby:
+
+1. **Najprościej – dwuklik:** otwórz plik `index.html` podwójnym kliknięciem
+   w przeglądarce (działa bez żadnej instalacji). Mapa Google/OSM oraz podgląd
+   linków wymagają internetu, ale cała reszta (style, logo, animacje) działa od razu.
+
+2. **Z lokalnym serwerem** (opcjonalnie, najbliżej warunków produkcyjnych):
 
 ```bash
 # w katalogu projektu
